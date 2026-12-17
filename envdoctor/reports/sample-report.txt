@@ -1,0 +1,23 @@
+ENVDOCTOR — DEVELOPMENT ENVIRONMENT REPORT
+==============================================
+Python       : 3.12.2 (cpython)
+Executable   : /path/to/python
+Disk location: /workspace/envdoctor
+Disk free    : 12,000,000,000 bytes (60.0%)
+
+Developer tools:
+  FOUND  git — /usr/bin/git
+  FOUND  python — /usr/bin/python
+  MISSING  docker
+
+Required Python modules:
+  FOUND  json
+  MISSING  requests
+
+Configured environment variables (values hidden):
+  SET  PATH
+  NOT SET  VIRTUAL_ENV
+
+Overall status: CHECK REQUIRED
+Missing modules: requests
+Missing tools: docker
