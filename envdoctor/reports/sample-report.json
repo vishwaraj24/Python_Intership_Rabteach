@@ -1,0 +1,8 @@
+{
+  "python": {"version": "3.12.2", "implementation": "cpython", "executable": "/path/to/python"},
+  "disk": {"location": "/workspace/envdoctor", "total_bytes": 20000000000, "used_bytes": 8000000000, "free_bytes": 12000000000, "free_percent": 60.0},
+  "environment_variables": [{"name": "PATH", "is_set": true}, {"name": "VIRTUAL_ENV", "is_set": false}],
+  "developer_tools": [{"name": "git", "path": "/usr/bin/git"}, {"name": "python", "path": "/usr/bin/python"}, {"name": "docker", "path": null}],
+  "required_modules": [{"name": "json", "available": true}, {"name": "requests", "available": false}],
+  "summary": {"missing_modules": ["requests"], "missing_tools": ["docker"], "ok": false}
+}

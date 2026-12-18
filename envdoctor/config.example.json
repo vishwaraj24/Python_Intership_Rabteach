@@ -1,0 +1,5 @@
+{
+  "required_modules": ["requests", "pytest"],
+  "tools": ["git", "python", "pip", "docker"],
+  "environment_variables": ["PATH", "VIRTUAL_ENV"]
+}

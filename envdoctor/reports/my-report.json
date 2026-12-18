@@ -1,0 +1,56 @@
+{
+  "python": {
+    "version": "3.14.11",
+    "implementation": "cpython",
+    "executable": "C:\\Users\\vishw\\Downloads\\envdoctor-rabtech-cli\\.venv\\Scripts\\python.exe"
+  },
+  "disk": {
+    "location": "C:\\Users\\vishw\\Downloads\\envdoctor-rabtech-cli\\envdoctor",
+    "total_bytes": 366004736000,
+    "used_bytes": 320634449920,
+    "free_bytes": 45370286080,
+    "free_percent": 12.4
+  },
+  "environment_variables": [],
+  "developer_tools": [
+    {
+      "name": "git",
+      "path": null
+    },
+    {
+      "name": "pip",
+      "path": "C:\\Users\\vishw\\Downloads\\envdoctor-rabtech-cli\\.venv\\Scripts\\pip.EXE"
+    },
+    {
+      "name": "pytest",
+      "path": "C:\\Users\\vishw\\Downloads\\envdoctor-rabtech-cli\\.venv\\Scripts\\pytest.EXE"
+    },
+    {
+      "name": "code",
+      "path": "C:\\Users\\vishw\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\code.CMD"
+    },
+    {
+      "name": "docker",
+      "path": null
+    },
+    {
+      "name": "node",
+      "path": null
+    },
+    {
+      "name": "npm",
+      "path": null
+    }
+  ],
+  "required_modules": [],
+  "summary": {
+    "missing_modules": [],
+    "missing_tools": [
+      "git",
+      "docker",
+      "node",
+      "npm"
+    ],
+    "ok": false
+  }
+}

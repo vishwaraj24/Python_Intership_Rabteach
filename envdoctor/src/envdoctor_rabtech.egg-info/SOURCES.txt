@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+src/envdoctor/__init__.py
+src/envdoctor/cli.py
+src/envdoctor/core.py
+src/envdoctor_rabtech.egg-info/PKG-INFO
+src/envdoctor_rabtech.egg-info/SOURCES.txt
+src/envdoctor_rabtech.egg-info/dependency_links.txt
+src/envdoctor_rabtech.egg-info/entry_points.txt
+src/envdoctor_rabtech.egg-info/requires.txt
+src/envdoctor_rabtech.egg-info/top_level.txt
+tests/test_core.py
