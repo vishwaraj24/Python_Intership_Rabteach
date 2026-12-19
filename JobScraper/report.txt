@@ -1,0 +1,21 @@
+WEB SCRAPING SUMMARY REPORT
+================================
+Generated (UTC): 2026-12-19 17:18:27
+Total jobs scraped: 100
+Unique companies: 99
+
+Top 10 job locations:
+- Stewartbury, AA: 1
+- Christopherville, AA: 1
+- Port Ericaburgh, AA: 1
+- East Seanview, AP: 1
+- North Jamieview, AP: 1
+- Davidville, AP: 1
+- South Christopher, AE: 1
+- Port Jonathan, AE: 1
+- Osbornetown, AE: 1
+- Scotttown, AP: 1
+
+Export status:
+- jobs.json: successful
+- jobs.csv: successful
